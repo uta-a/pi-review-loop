@@ -1,0 +1,39 @@
+{
+  "name": "pi-review-loop",
+  "version": "0.1.0",
+  "description": "Opt-in implementation, independent Git or local diff review and bounded repairs for Pi.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/uta-a/pi-review-loop.git"
+  },
+  "homepage": "https://github.com/uta-a/pi-review-loop#readme",
+  "bugs": "https://github.com/uta-a/pi-review-loop/issues",
+  "type": "module",
+  "license": "MIT",
+  "keywords": ["pi-package", "code-review", "review-loop"],
+  "files": ["src", "skills", "README.md", "CHANGELOG.md"],
+  "pi": {
+    "extensions": ["./src/index.ts"],
+    "skills": ["./skills"]
+  },
+  "scripts": {
+    "test": "node --test test/*.test.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "diff": "^8.0.4",
+    "ignore": "^7.0.8"
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "^1.9.0",
+    "@earendil-works/pi-ai": "*",
+    "typebox": "*"
+  },
+  "devDependencies": {
+    "@earendil-works/pi-ai": "*",
+    "@earendil-works/pi-coding-agent": "^1.9.0",
+    "@types/node": "^24.0.0",
+    "typebox": "*",
+    "typescript": "^5.9.0"
+  }
+}
